@@ -1,0 +1,1 @@
+Url to access image: http://udacity-fbi-project-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://fastly.picsum.photos/id/10/2500/1667.jpg?hmac=J04WWC_ebchx3WwzbM-Z4_KC_LeLBWr5LZMaAkWkF68
